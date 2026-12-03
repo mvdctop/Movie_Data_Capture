@@ -7,7 +7,9 @@ MDC - Movie Data Crawler（原 Movie Data Capture）是一款用于整理电影�
 MDC 可以自动识别媒体文件，获取标题、演员、简介、海报、背景图等信息，并生成标准 NFO 文件，帮助你快速整理本地媒体库。
 
 [官方网站](https://www.mvdc.top) | [博客](https://docs.mvdc.top/blog)
- 
+
+部分代码开源
+
 ## ✨主要功能
 
 - **支持 AI 解析几乎所有网页媒体信息**
