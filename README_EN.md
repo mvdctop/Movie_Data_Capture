@@ -6,6 +6,8 @@ MDC automatically identifies media files, retrieves titles, cast details, synops
 
 [Offical Website](https://www.mvdc.top) | [Blog](https://docs.mvdc.top/blog)
 
+Partial source code is open source.
+
 ## ✨ Key Features
 
 - **AI-powered extraction of media information from almost any webpage**
