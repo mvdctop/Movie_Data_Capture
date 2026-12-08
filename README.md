@@ -6,13 +6,17 @@
 
 MDC organizes movie and TV files into a local media library. It matches filenames to metadata sources and saves an XML `.nfo` file and artwork beside each video. You can review the collection in MDC or scan the organized folder with Plex, Emby, Jellyfin or Kodi.
 
+MDC supports hardlinks, symlinks and generated STRM files. These modes leave the original video at its existing path, so torrent seeding can continue.
+
 Official website - [www.mvdc.top](https://www.mvdc.top/)
 
 ## AI filename recognition and webpage scraping
 
-MDC uses AI to identify titles, years, episode markers or catalog IDs buried among release tags and technical labels. It uses those clues to retry matching against configured sources and fetch metadata and artwork.
+MDC uses AI to identify titles, years, episode markers or catalog IDs buried in messy filenames packed with release tags and technical labels. It uses those clues to retry matching against configured sources and fetch metadata and artwork.
 
 If the available sources come up short, provide a work page. MDC can extract available titles, cast, synopses and images from different page layouts. Use fast parsing for the supplied page or deep parsing to follow relevant links, then review the result before saving NFO and artwork.
+
+AI filename recognition and webpage scraping require BYOK (Bring Your Own Key). Add your own AI provider API key in MDC to enable these features.
 
 ### Example input before matching
 
@@ -20,10 +24,10 @@ If the available sources come up short, provide a work page. MDC can extract ava
 [GROUP][MKVSUB][Orbit]2024[1080p][WEB-DL][x265][MultiSub].mkv
 [WEBRip]Harbor.2025.S02E03.2160p.HDR.x265-GROUP[MultiSub].mkv
 [REPACK][E07]North_Pier--2023__[S03][2160p.WEB-DL][HDR10+][DDP5.1.Atmos][H265]-GROUP[MultiSub].mkv
-[e.g.com]DEMI-001_1080p.mp4
+[e.g.com]ABC-001_1080p.mp4
 ```
 
-Possible matches: **Orbit (2024)**, **Harbor (2025) · S02E03**, **North Pier (2023) · S03E07**, and **DEMI-001**. Results depend on the clues in the filename and the available sources.
+Possible matches: **Orbit (2024)**, **Harbor (2025) · S02E03**, **North Pier (2023) · S03E07**, and **ABC-001**. Results depend on the clues in the filename and the available sources.
 
 ## Try it on one title
 
@@ -32,11 +36,12 @@ Possible matches: **Orbit (2024)**, **Harbor (2025) · S02E03**, **North Pier (2
 3. Choose a naming rule and save the result. A movie folder might look like this.
 
 ```text
-Movies/
-└── Orbit (2024)/
-    ├── Orbit (2024).mkv
-    ├── Orbit (2024).nfo
-    └── poster.jpg
+Orbit.2024/
+├── {OriginalMovieName}.mkv
+├── {OriginalMovieName}.nfo
+├── {OriginalMovieName}-poster.jpg
+├── {OriginalMovieName}-fanart.jpg
+└── {OriginalMovieName}-thumb.jpg
 ```
 
 ## Working with your library
@@ -47,7 +52,7 @@ Movies/
 
 ## Metadata sources and matching
 
-1. Set the lookup order for your media type. Use TMDB for general movies and TV, or a configured catalog source for files named with a work identifier such as `[e.g.com]DEMI-001_1080p.mp4`.
+1. Set the lookup order for your media type. Use TMDB for general movies and TV, or a configured catalog source for files named with a work identifier such as `[e.g.com]ABC-001_1080p.mp4`.
 2. Check the matched title, release year and artwork. If the result is wrong, try a more explicit filename or a different source. Some sources require their own credentials.
 3. Use AI filename recognition to retry a failed match, or provide a known work page to fill missing fields. Fast parsing focuses on the supplied page, while deep parsing can follow relevant links. Review the result before writing it to disk.
 
@@ -57,7 +62,7 @@ Movies/
 | --- | --- | --- |
 | Movie | `Orbit.2024.1080p.WEB-DL.mkv` | Title and release year |
 | TV episode | `Harbor.S02E03.2025.2160p.WEBRip.mkv` | Series title and season/episode marker |
-| Catalog file | `DEMI-001.mp4` | Full catalog identifier |
+| Code-named file | `ABC-001.mp4` | Full catalog identifier |
 
 Episode filenames can use `S02E03` or `2x03`. An episode-only marker such as `EP03` is treated as season 1, episode 3. [Media file naming guide](https://docs.mvdc.top/naming)
 
