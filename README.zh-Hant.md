@@ -20,6 +20,8 @@ AI 檔名辨識與網頁擷取需使用 BYOK（自備 API 金鑰）。在 MDC �
 
 ### 辨識前的原始檔名範例
 
+<img src="images/exp1.jpg" width="420" alt="單檔擷取視窗從原始檔名辨識出 The Matrix">
+
 ```text
 [GROUP][MKVSUB][Orbit]2024[1080p][WEB-DL][x265][MultiSub].mkv
 [WEBRip]Harbor.2025.S02E03.2160p.HDR.x265-GROUP[MultiSub].mkv
@@ -28,6 +30,14 @@ AI 檔名辨識與網頁擷取需使用 BYOK（自備 API 金鑰）。在 MDC �
 ```
 
 可能辨識出的結果依次為 **Orbit (2024)**、**Harbor (2025) 第 2 季第 3 集**、**North Pier (2023) 第 3 季第 7 集**和 **ABC-001**。結果視乎檔名線索及可用資料來源。
+
+## 媒體瀏覽器
+
+開啟本機資料夾即可瀏覽現有的 NFO 和圖片，無須產生快取。透過海報牆尋找影片、查看詳情及編輯中繼資料。
+
+| 影片詳情 | 中繼資料編輯 | 海報牆 |
+| --- | --- | --- |
+| <img src="images/exp2.jpg" width="280" alt="影片詳情"> | <img src="images/exp3.jpg" width="280" alt="中繼資料編輯"> | <img src="images/exp4.jpg" width="280" alt="海報牆"> |
 
 ## 從一部電影開始
 

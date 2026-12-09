@@ -20,6 +20,8 @@ AI 文件名识别与网页刮削需要 BYOK（自备 API 密钥）。在 MDC �
 
 ### 识别前的原始文件名示例
 
+<img src="images/exp1.jpg" width="420" alt="单文件刮削窗口从原始文件名中识别出 The Matrix">
+
 ```text
 [GROUP][MKVSUB][Orbit]2024[1080p][WEB-DL][x265][MultiSub].mkv
 [WEBRip]Harbor.2025.S02E03.2160p.HDR.x265-GROUP[MultiSub].mkv
@@ -28,6 +30,14 @@ AI 文件名识别与网页刮削需要 BYOK（自备 API 密钥）。在 MDC �
 ```
 
 可能的识别结果依次为 **Orbit (2024)**、**Harbor (2025) 第 2 季第 3 集**、**North Pier (2023) 第 3 季第 7 集**和 **ABC-001**。结果取决于文件名中的线索和可用的数据源。
+
+## 媒体浏览器
+
+打开本地目录即可浏览已有的 NFO 和图片，无需生成缓存。通过海报墙查找影片、查看详情和编辑元数据。
+
+| 影片详情 | 元数据编辑 | 海报墙 |
+| --- | --- | --- |
+| <img src="images/exp2.jpg" width="280" alt="影片详情"> | <img src="images/exp3.jpg" width="280" alt="元数据编辑"> | <img src="images/exp4.jpg" width="280" alt="海报墙"> |
 
 ## 从一部影片开始
 

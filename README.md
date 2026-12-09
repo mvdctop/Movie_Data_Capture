@@ -20,6 +20,8 @@ AI filename recognition and webpage scraping require BYOK (Bring Your Own Key). 
 
 ### Example input before matching
 
+<img src="images/exp1.jpg" width="420" alt="Single-file scraping dialog with The Matrix recognized from the filename">
+
 ```text
 [GROUP][MKVSUB][Orbit]2024[1080p][WEB-DL][x265][MultiSub].mkv
 [WEBRip]Harbor.2025.S02E03.2160p.HDR.x265-GROUP[MultiSub].mkv
@@ -28,6 +30,14 @@ AI filename recognition and webpage scraping require BYOK (Bring Your Own Key). 
 ```
 
 Possible matches: **Orbit (2024)**, **Harbor (2025) · S02E03**, **North Pier (2023) · S03E07**, and **ABC-001**. Results depend on the clues in the filename and the available sources.
+
+## Media browser
+
+Open a local folder and browse its existing NFO files and artwork without generating a cache. Use the poster wall to find titles, view details and edit metadata.
+
+| Media details | Metadata editor | Poster wall |
+| --- | --- | --- |
+| <img src="images/exp2.jpg" width="280" alt="Media details"> | <img src="images/exp3.jpg" width="280" alt="Metadata editor"> | <img src="images/exp4.jpg" width="280" alt="Poster wall"> |
 
 ## Try it on one title
 
