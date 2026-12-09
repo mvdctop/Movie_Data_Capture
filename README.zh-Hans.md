@@ -8,7 +8,11 @@ MDC 用于整理本地电影和剧集。它根据文件名匹配元数据，把�
 
 MDC 支持创建硬链接和软链接，也能生成 STRM 文件。这些方式保留原视频路径，整理媒体库时可以继续做种。
 
-官网 - [www.mvdc.top](https://www.mvdc.top/)
+### 官网
+
+[www.mvdc.top](https://www.mvdc.top/)
+
+**下载后需注册，[注册即享](https://user.mvdc.top/user/register) 50 个文件免费刮削额度。订阅仅需 [5 美元起](https://www.mvdc.top/zh-CN/pricing)。**
 
 ## AI 识别文件名与网页刮削
 
@@ -33,7 +37,7 @@ AI 文件名识别与网页刮削需要 BYOK（自备 API 密钥）。在 MDC �
 
 ## 媒体浏览器
 
-打开本地目录即可浏览已有的 NFO 和图片，无需生成缓存。通过海报墙查找影片、查看详情和编辑元数据。
+打开本地目录即可**免费浏览**已有的 NFO 和图片，无需生成缓存。通过海报墙查找影片、查看详情和编辑元数据。
 
 | 影片详情 | 元数据编辑 | 海报墙 |
 | --- | --- | --- |
@@ -102,4 +106,4 @@ Plex Media Server 1.43.1 或更新版本可通过 **Plex NFO Movie** 或 **Plex 
 
 **常规抓取需要 AI 密钥吗？** 常规匹配使用已配置的元数据源。若当前配置需要 TMDB 等数据源的密钥，它与 AI 密钥分别设置。
 
-**去哪里看配置说明和更新记录？** 参阅[官方文档](https://docs.mvdc.top)和[更新日志](https://docs.mvdc.top/blog/updates)。
+**去哪里看配置说明和更新记录？** 参阅**[文档](https://docs.mvdc.top)**和[更新日志](https://docs.mvdc.top/blog/updates)。

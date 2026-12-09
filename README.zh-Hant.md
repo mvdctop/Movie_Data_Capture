@@ -8,7 +8,11 @@ MDC 可整理本機的電影和影集。它根據檔名比對資料來源，將�
 
 MDC 支援建立硬連結、符號連結及產生 STRM 檔案。這些方式會保留原始影片路徑，整理媒體庫時可繼續做種。
 
-官網 - [www.mvdc.top](https://www.mvdc.top/)
+### 官網
+
+[www.mvdc.top](https://www.mvdc.top/)
+
+**下載後須註冊才能使用，[註冊即享](https://user.mvdc.top/user/register) 50 個檔案的免費擷取額度。訂閱只要 [5 美元起](https://www.mvdc.top/zh-HK/pricing)。**
 
 ## AI 辨識檔名與網頁擷取
 
@@ -33,7 +37,7 @@ AI 檔名辨識與網頁擷取需使用 BYOK（自備 API 金鑰）。在 MDC �
 
 ## 媒體瀏覽器
 
-開啟本機資料夾即可瀏覽現有的 NFO 和圖片，無須產生快取。透過海報牆尋找影片、查看詳情及編輯中繼資料。
+開啟本機資料夾即可**免費瀏覽**現有的 NFO 和圖片，無須產生快取。透過海報牆尋找影片、查看詳情及編輯中繼資料。
 
 | 影片詳情 | 中繼資料編輯 | 海報牆 |
 | --- | --- | --- |
@@ -102,4 +106,4 @@ Plex Media Server 1.43.1 或更新版本可透過 **Plex NFO Movie** 或 **Plex 
 
 **一般擷取需要 AI 金鑰嗎？** 一般比對使用已設定的資料來源。如目前設定需要 TMDB 等來源的金鑰，請與 AI 金鑰分開設定。
 
-**在哪裡查看設定說明和更新紀錄？** 請參閱[官方文件](https://docs.mvdc.top)和[更新紀錄](https://docs.mvdc.top/blog/updates)。
+**在哪裡查看設定說明和更新紀錄？** 請參閱**[文件](https://docs.mvdc.top)**和[更新紀錄](https://docs.mvdc.top/blog/updates)。

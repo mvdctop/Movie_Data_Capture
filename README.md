@@ -8,7 +8,11 @@ MDC organizes movie and TV files into a local media library. It matches filename
 
 MDC supports hardlinks, symlinks and generated STRM files. These modes leave the original video at its existing path, so torrent seeding can continue.
 
-Official website - [www.mvdc.top](https://www.mvdc.top/)
+### Official website
+
+[www.mvdc.top](https://www.mvdc.top/)
+
+**[Sign up](https://user.mvdc.top/user/register) after downloading to use MDC and scrape 50 files for free. Subscriptions start at just [US$5](https://www.mvdc.top/en-US/pricing).**
 
 ## AI filename recognition and webpage scraping
 
@@ -33,7 +37,7 @@ Possible matches: **Orbit (2024)**, **Harbor (2025) · S02E03**, **North Pier (2
 
 ## Media browser
 
-Open a local folder and browse its existing NFO files and artwork without generating a cache. Use the poster wall to find titles, view details and edit metadata.
+Open a local folder and browse its existing NFO files and artwork without generating a cache. **This feature is free.** Use the poster wall to find titles, view details and edit metadata.
 
 | Media details | Metadata editor | Poster wall |
 | --- | --- | --- |
@@ -102,4 +106,4 @@ Plex Media Server 1.43.1 or newer can read local NFO through **Plex NFO Movie** 
 
 **Do I need an AI key for ordinary scraping?** Standard matching uses configured metadata sources. A source-specific key, such as a TMDB key when required by your setup, is separate from your AI key.
 
-**Where can I find setup instructions?** See the [official documentation](https://docs.mvdc.top) or [release notes](https://docs.mvdc.top/blog/updates).
+**Where can I find setup instructions?** See **[Docs](https://docs.mvdc.top)** or [release notes](https://docs.mvdc.top/blog/updates).
