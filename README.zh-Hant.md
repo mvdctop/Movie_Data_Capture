@@ -8,9 +8,7 @@ MDC 可整理本機的電影和影集。它根據檔名比對資料來源，將�
 
 MDC 支援建立硬連結、符號連結及產生 STRM 檔案。這些方式會保留原始影片路徑，整理媒體庫時可繼續做種。
 
-### 官網
-
-[www.mvdc.top](https://www.mvdc.top/)
+### [官網](https://www.mvdc.top/)
 
 **下載後須註冊才能使用，[註冊即享](https://user.mvdc.top/user/register) 50 個檔案的免費擷取額度。訂閱只要 [5 美元起](https://www.mvdc.top/zh-HK/pricing)。**
 

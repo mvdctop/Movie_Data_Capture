@@ -8,9 +8,7 @@ MDC organizes movie and TV files into a local media library. It matches filename
 
 MDC supports hardlinks, symlinks and generated STRM files. These modes leave the original video at its existing path, so torrent seeding can continue.
 
-### Official website
-
-[www.mvdc.top](https://www.mvdc.top/)
+### [Official website](https://www.mvdc.top/)
 
 **[Sign up](https://user.mvdc.top/user/register) after downloading to use MDC and scrape 50 files for free. Subscriptions start at just [US$5](https://www.mvdc.top/en-US/pricing).**
 

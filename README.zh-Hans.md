@@ -8,9 +8,7 @@ MDC 用于整理本地电影和剧集。它根据文件名匹配元数据，把�
 
 MDC 支持创建硬链接和软链接，也能生成 STRM 文件。这些方式保留原视频路径，整理媒体库时可以继续做种。
 
-### 官网
-
-[www.mvdc.top](https://www.mvdc.top/)
+### [官网](https://www.mvdc.top/)
 
 **下载后需注册，[注册即享](https://user.mvdc.top/user/register) 50 个文件免费刮削额度。订阅仅需 [5 美元起](https://www.mvdc.top/zh-CN/pricing)。**
 
