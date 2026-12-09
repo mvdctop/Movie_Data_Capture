@@ -6,7 +6,7 @@
 
 MDC organizes movie and TV files into a local media library. It matches filenames to metadata sources and saves an XML `.nfo` file and artwork beside each video. You can review the collection in MDC or scan the organized folder with Plex, Emby, Jellyfin or Kodi.
 
-MDC supports hardlinks, symlinks and generated STRM files. These modes leave the original video at its existing path, so torrent seeding can continue.
+MDC supports hardlinks, symlinks and generated STRM files, so you can organize your media library without moving the original files.
 
 ### [Official website](https://www.mvdc.top/)
 
