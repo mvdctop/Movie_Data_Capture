@@ -1,5 +1,7 @@
 # MDC · Movie Data Crawler
 
+![](images/MDC_social_preview.jpg)
+
 [English](README.md) | [简体中文](README.zh-Hans.md) | [繁体中文](README.zh-Hant.md) | [日本語](README.ja-JP.md)
 
 [![Release](https://img.shields.io/github/v/release/mvdctop/Movie_Data_Capture)](https://github.com/mvdctop/Movie_Data_Capture/releases) [![GitHub stars](https://img.shields.io/github/stars/mvdctop/Movie_Data_Capture)](https://github.com/mvdctop/Movie_Data_Capture/stargazers)
