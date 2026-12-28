@@ -43,6 +43,11 @@ AI によるファイル名認識とウェブページからの情報取得を�
 | --- | --- | --- |
 | <img src="images/exp2.jpg" width="280" alt="作品の詳細"> | <img src="images/exp3.jpg" width="280" alt="メタデータ編集"> | <img src="images/exp4.jpg" width="280" alt="ポスター一覧"> |
 
+## MDC のオープンソースコンポーネント
+
+- [MDC Player](https://github.com/mvdctop/mdc-player) — ローカル動画をブラウザーで再生できる NiceGUI ベースのプレーヤー。音声トラックや字幕の切り替え、チャプター移動に対応しています。
+- [MDC FaceDetector](https://github.com/mvdctop/mdc-facedetector) — YuNet を使った軽量な Python 顔検出ライブラリ。NumPy や OpenCV のインストールは不要で、CPU 上でオフライン動作します。
+
 ## まずは映画を1本整理する
 
 1. [ダウンロードページ](https://www.mvdc.top/ja-JP/download)から Windows 版または macOS 版を入手します。Linux や NAS では、同じページの Docker 導入ガイドを参照してください。

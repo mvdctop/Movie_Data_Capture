@@ -43,6 +43,11 @@ Open a local folder and browse its existing NFO files and artwork without genera
 | --- | --- | --- |
 | <img src="images/exp2.jpg" width="280" alt="Media details"> | <img src="images/exp3.jpg" width="280" alt="Metadata editor"> | <img src="images/exp4.jpg" width="280" alt="Poster wall"> |
 
+## MDC open-source components
+
+- [MDC Player](https://github.com/mvdctop/mdc-player) — A NiceGUI player for watching local videos in the browser, with selectable audio tracks and subtitles and chapter navigation.
+- [MDC FaceDetector](https://github.com/mvdctop/mdc-facedetector) — A lightweight Python face detection library based on YuNet. It runs offline on a CPU and requires neither NumPy nor OpenCV.
+
 ## Try it on one title
 
 1. [Download MDC](https://www.mvdc.top/en-US/download) for Windows or macOS, or follow the Docker guide on the download page for Linux and NAS.

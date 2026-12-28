@@ -43,6 +43,11 @@ AI 檔名辨識與網頁擷取需使用 BYOK（自備 API 金鑰）。在 MDC �
 | --- | --- | --- |
 | <img src="images/exp2.jpg" width="280" alt="影片詳情"> | <img src="images/exp3.jpg" width="280" alt="中繼資料編輯"> | <img src="images/exp4.jpg" width="280" alt="海報牆"> |
 
+## MDC 開源元件
+
+- [MDC Player](https://github.com/mvdctop/mdc-player) — 以 NiceGUI 打造的本機影片播放器，可在瀏覽器播放影片，支援切換音軌、字幕與跳轉章節。
+- [MDC FaceDetector](https://github.com/mvdctop/mdc-facedetector) — 以 YuNet 為基礎的輕量級 Python 人臉偵測函式庫，可在 CPU 上離線執行，無須安裝 NumPy 或 OpenCV。
+
 ## 從一部電影開始
 
 1. 前往[GitHub Releases](https://github.com/mvdctop/Movie_Data_Capture/releases) 取得 Windows 或 macOS 版本。在 Linux 或 NAS 上部署可參閱 [Docker 部署指南](https://docs.mvdc.top/zh-Hant/clients#%F0%9F%90%B3-docker)。

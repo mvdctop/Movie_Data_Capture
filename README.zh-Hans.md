@@ -43,6 +43,11 @@ AI 文件名识别与网页刮削需要 BYOK（自备 API 密钥）。在 MDC �
 | --- | --- | --- |
 | <img src="images/exp2.jpg" width="280" alt="影片详情"> | <img src="images/exp3.jpg" width="280" alt="元数据编辑"> | <img src="images/exp4.jpg" width="280" alt="海报墙"> |
 
+## MDC 开源组件
+
+- [MDC Player](https://github.com/mvdctop/mdc-player) — 基于 NiceGUI 的本地视频播放器，在浏览器中播放视频，支持切换音轨、字幕和跳转章节。
+- [MDC FaceDetector](https://github.com/mvdctop/mdc-facedetector) — 基于 YuNet 的轻量级 Python 人脸检测库，可在 CPU 上离线运行，无需安装 NumPy 或 OpenCV。
+
 ## 从一部影片开始
 
 1. 在[下载页](https://www.mvdc.top/zh-CN/download)获取 Windows 或 macOS 版。在 Linux 或 NAS 上部署可参考同页的 Docker 指南。
